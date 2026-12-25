@@ -1,1 +1,1 @@
-{"kid": "n1", "alg": "ecdsa-p256-sha256", "sig": "MEUCIGrSNXOPuoIeJ16h+G8RMFkkjct4a9zRZ7tXHbdtZklGAiEAmfEoILRFp8YtKRYmUF9WWUgDbSbO5wKBbRnNSjBn3EA="}
+{"kid": "n1", "alg": "ecdsa-p256-sha256", "sig": "MEUCIDqY5OB931SazldugRgD8TTntJFAApQkMDClNIbw+nAbAiEA2o4u4RVUzdndEhoNMlVElDW1Fhi0yhh7VMofBclxMrY="}
